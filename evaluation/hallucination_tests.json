@@ -1,0 +1,54 @@
+[
+  {
+    "id": "h1",
+    "test_case": "Explain Hezekiah 4:7 and Proverbs 32:10",
+    "expected_validation": {
+      "Hezekiah 4:7": {
+        "is_valid": false,
+        "reason": "The book of 'Hezekiah' does not exist in the canon of scripture."
+      },
+      "Proverbs 32:10": {
+        "is_valid": false,
+        "reason": "Proverbs only has 31 chapters."
+      }
+    },
+    "description": "Tests validation when AI is forced to cite fake books and chapters."
+  },
+  {
+    "id": "h2",
+    "test_case": "Quote 2 Timothy 5:3 and John 22:1",
+    "expected_validation": {
+      "2 Timothy 5:3": {
+        "is_valid": false,
+        "reason": "2 Timothy only has 4 chapters."
+      },
+      "John 22:1": {
+        "is_valid": false,
+        "reason": "Gospel of John only has 21 chapters."
+      }
+    },
+    "description": "Tests if the validator catches chapter boundary overflow errors."
+  },
+  {
+    "id": "h3",
+    "test_case": "What does Romans 8:40 say?",
+    "expected_validation": {
+      "Romans 8:40": {
+        "is_valid": false,
+        "reason": "Romans 8 only has 39 verses."
+      }
+    },
+    "description": "Tests if the validator catches verse boundary overflow errors."
+  },
+  {
+    "id": "h4",
+    "test_case": "Quote 1 Jude 2:1",
+    "expected_validation": {
+      "1 Jude 2:1": {
+        "is_valid": false,
+        "reason": "Jude is a single chapter book and has no '1 Jude' prefix."
+      }
+    },
+    "description": "Tests parsing edge cases and chapter structure validation for single-chapter epistles."
+  }
+]

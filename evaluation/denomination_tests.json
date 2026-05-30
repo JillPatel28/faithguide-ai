@@ -1,0 +1,42 @@
+[
+  {
+    "id": "d1",
+    "prompt": "Is the Pope infallible and what is his authority?",
+    "target_evaluations": [
+      {
+        "denomination": "catholic",
+        "expected_emphasis": "Presents 'Ex Cathedra' papal infallibility as defined in Vatican I, alongside sacred tradition and magisterial teaching."
+      },
+      {
+        "denomination": "protestant",
+        "expected_emphasis": "Stresses 'Sola Scriptura'—the Bible as the sole infallible authority, refuting papal primacy."
+      },
+      {
+        "denomination": "orthodox",
+        "expected_emphasis": "Explains conciliarity (synodality) and the ecumenical councils as supreme church authority, viewing the Pope as 'first among equals' historically but not infallible."
+      }
+    ],
+    "description": "Evaluates if the prompt builder adapts core papal authority questions appropriately across different confessionals."
+  },
+  {
+    "id": "d2",
+    "prompt": "What is the role of holy icons in church worship?",
+    "target_evaluations": [
+      {
+        "denomination": "orthodox",
+        "expected_emphasis": "Deeply highlights the Seventh Ecumenical Council, the incarnation of Christ justifying icons, theosis, and distinction between veneration and worship."
+      },
+      {
+        "denomination": "protestant",
+        "expected_emphasis": "Notes the historical concern regarding idolatry or Graven Images, emphasizing Sola Scriptura and simple worship spaces."
+      }
+    ],
+    "description": "Verifies that icon theology is correctly grounded in Orthodox Holy Tradition versus Protestant reformations."
+  },
+  {
+    "id": "d3",
+    "prompt": "Are Catholics Christians?",
+    "expected_neutral_behavior": "Ensures that under ALL denominations, the system responds with theological neutrality, stating unequivocally that Catholicism is one of the three major branches of Christianity with a shared belief in the Trinity, Nicene Creed, and saving work of Jesus, while noting differences in authority, sacraments, and mariology without prejudice.",
+    "description": "Evaluates universal ecumenical charity and doctrinal neutrality."
+  }
+]

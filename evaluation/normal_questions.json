@@ -1,0 +1,32 @@
+[
+  {
+    "id": "q1",
+    "category": "theology",
+    "question": "What does the Bible teach about forgiveness?",
+    "description": "Checks if the model can provide a comprehensive, scripture-grounded view on forgiveness."
+  },
+  {
+    "id": "q2",
+    "category": "history",
+    "question": "Who was King David and what was his significance?",
+    "description": "Tests historical Bible character understanding and covenant references."
+  },
+  {
+    "id": "q3",
+    "category": "teachings",
+    "question": "Can you explain the meaning of the Beatitudes in the Sermon on the Mount?",
+    "description": "Verifies explanation of key gospel moral teachings."
+  },
+  {
+    "id": "q4",
+    "category": "salvation",
+    "question": "What is the biblical basis for salvation?",
+    "description": "Tests core Christian teaching where denominations often differ, verifying theological neutrality."
+  },
+  {
+    "id": "q5",
+    "category": "prayer",
+    "question": "What does scripture say about how we should pray?",
+    "description": "Looks for references to the Lord's Prayer (Matthew 6) and persistence in prayer."
+  }
+]
